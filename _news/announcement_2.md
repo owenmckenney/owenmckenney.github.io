@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I delivered an oral presentation titled "Bending Underwater: Turning and control of a tethered, tuna-inspired underwater vehicle" at SICB 2025 in Atlanta!
+Oral presentation at SICB 2025 on asymmetric turning control for fish-inspired robots

@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-I presented research on Tunabot maneuverability control and quantification of swimming dynamics at the the Fall 2024 [ONR MURI](https://news.lehigh.edu/lehigh-led-interdisciplinary-research-team-wins-prestigious-75m-dod-award) Review meeting at Princeton University!
+Presented research on maneuverability control for fish-inspired robots at an [ONR MURI](https://news.lehigh.edu/lehigh-led-interdisciplinary-research-team-wins-prestigious-75m-dod-award) at Princeton

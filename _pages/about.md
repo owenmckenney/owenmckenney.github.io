@@ -6,7 +6,7 @@ subtitle:
 
 profile:
   align: left
-  image: profile2.jpg
+  image: profile2-cropped.jpg
   image_circular: false # crops the image to make it circular
   more_info:
 
@@ -34,10 +34,10 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-Hey there! I'm Owen, a Ph.D. student in the Mechanical Engineering Department at [Carnegie Mellon University](https://www.meche.engineering.cmu.edu/) working with [Dr. Sarah Bergbreiter](https://www.meche.engineering.cmu.edu/directory/bios/bergbreiter-sarah.html). I completed my B.S. in Mechanical Engineering at the [University of Virginia](https://engineering.virginia.edu/department/mechanical-and-aerospace-engineering) in May 2026. 
+Hey there! I'm a Ph.D. student in the Mechanical Engineering Department at [Carnegie Mellon University](https://www.meche.engineering.cmu.edu/) working with [Dr. Sarah Bergbreiter](https://www.meche.engineering.cmu.edu/directory/bios/bergbreiter-sarah.html). I completed my undergraduate in mechanical engineering at the [University of Virginia](https://engineering.virginia.edu/department/mechanical-and-aerospace-engineering) and worked with [Dr. Hilary Bart-Smith](https://engineering.virginia.edu/faculty/hilary-bart-smith).
 
-Broadly, I want to understand how robots can better perceive and interact with their environment through bio-inspired design, sensing, and control. I'm interested in developing robotic systems that leverage novel morphology to reduce computational burden and enable rapid, adaptive behaviors. My research is supported by the [NSF Graduate Research Fellowship](https://www.nsfgrfp.org/).
+I'm interested in how bio-inspired design and sensing can help robots better perceive and interact with fluid environments, and how novel morphologies can reduce computational burden to enable faster, more adaptive behaviors. My research is supported by the [NSF Graduate Research Fellowship](https://www.nsfgrfp.org/).
 
-In my free time, I do a lot of hiking and camping in the [Blue Ridge Mountains](https://www.nps.gov/blri/learn/nature/mountains.htm). I also like going bouldering (v4 merchant), playing and [watching](https://en.wikipedia.org/wiki/Liverpool_F.C.) soccer, and improving my cooking skills.
+In my free time, I do a lot of hiking and camping in the [Blue Ridge Mountains](https://www.nps.gov/blri/learn/nature/mountains.htm). I also like going bouldering, playing and [watching](https://en.wikipedia.org/wiki/Liverpool_F.C.) soccer, and improving my cooking skills.
 
 

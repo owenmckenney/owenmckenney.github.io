@@ -58,6 +58,10 @@ ul.task-list input[type="checkbox"] {
 .profile {
   width: 100%;
 
+  img {
+    width: 60%;
+  }
+
   .more-info {
     margin-bottom: 5px;
     margin-top: 5px;
@@ -70,17 +74,27 @@ ul.task-list input[type="checkbox"] {
   }
 }
 
-.profile.float-right {
-  margin-left: 0.5rem;
-}
-
-.profile.float-left {
-  margin-right: -5rem;
+// the third about paragraph always starts below the photo
+.profile + .clearfix > p:nth-of-type(3) {
+  clear: both;
 }
 
 @media (min-width: 576px) {
+  .profile.float-right {
+    margin-left: 2rem;
+  }
+
+  .profile.float-left {
+    margin-right: 2rem;
+  }
+
   .profile {
-    width: 30%;
+    // sized so the photo is as tall as the first two about paragraphs
+    width: 165px;
+
+    img {
+      width: 100%;
+    }
 
     .address {
       p {

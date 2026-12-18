@@ -4,7 +4,7 @@ title: other projects
 permalink: /projects/
 description: Selected projects. [See some other assorted technical work here](/assets/pdf/Owen-McKenney-Technical-Portfolio.pdf)
 reports_description: Written to help me better retain information
-nav: true
+nav: false # true shows the "other projects" tab, false hides it
 nav_order: 4
 horizontal: false
 ---

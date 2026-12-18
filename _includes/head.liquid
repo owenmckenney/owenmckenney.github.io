@@ -87,6 +87,10 @@
   id="highlight_theme_dark"
 >
 <script>
+  {% unless site.enable_darkmode %}
+    {% comment %} ignore any saved or system preference {% endcomment %}
+    determineThemeSetting = () => "light";
+  {% endunless %}
   initTheme();
 </script>
 
