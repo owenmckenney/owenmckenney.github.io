@@ -7,6 +7,12 @@
 .publications {
   margin-top: 2rem;
 
+  // wider than the page container on large screens, still centered
+  @media (min-width: 1200px) {
+    margin-left: -100px;
+    margin-right: -100px;
+  }
+
   h1 {
     color: var(--global-theme-color);
     font-size: 2rem;
@@ -85,10 +91,21 @@
           width: calc(100% - 30px);
           height: 103.35px;
         }
+
+        // same line box as the title so the year sits on the title's first line
+        .pub-year {
+          align-self: flex-start;
+          justify-content: flex-end;
+          font-size: 1.25rem;
+          line-height: 1.5625rem;
+          color: var(--global-text-color-light);
+        }
       }
 
       .title {
-        font-weight: bolder;
+        font-weight: bold;
+        font-size: 1.25rem;
+        line-height: 1.25;
         margin-bottom: 0.375rem;
       }
 

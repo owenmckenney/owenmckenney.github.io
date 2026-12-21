@@ -199,6 +199,9 @@
     </div>
   </div>
 
+  <!-- Year, right side, centered on the image -->
+  <div class="col-sm-2 d-none d-sm-flex pub-year">{{ entry.year }}</div>
+
   <!-- Badges and hidden blocks, on their own row so they do not stretch the image -->
   <div class="{% if site.enable_publication_thumbnails %}col-sm-8 offset-sm-2{% else %}col-sm-10{% endif %}">
     {% if site.enable_publication_badges %}

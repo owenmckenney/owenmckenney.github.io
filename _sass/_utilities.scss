@@ -546,3 +546,29 @@ figure.cover {
 mjx-container[jax="CHTML"][display="true"] {
   overflow-x: auto;
 }
+
+// Slim rounded scrollbar for news list
+.news .table-responsive::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.news .table-responsive::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.news .table-responsive::-webkit-scrollbar-thumb {
+  background: rgba(128, 128, 128, 0.5);
+  border-radius: 3px;
+}
+
+.news .table-responsive::-webkit-scrollbar-button {
+  display: none;
+}
+
+@supports not selector(::-webkit-scrollbar) {
+  .news .table-responsive {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(128, 128, 128, 0.5) transparent;
+  }
+}
