@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Received the 2026 [NSF Graduate Research Fellowship](https://www.nsfgrfp.org/)!
+Received the 2026 [NSF Graduate Research Fellowship](https://www.nsf.gov/funding/initiatives/grfp/about)!

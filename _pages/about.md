@@ -36,7 +36,7 @@ latest_posts:
 
 Hey there! I'm a Ph.D. student in the Mechanical Engineering Department at [Carnegie Mellon University](https://www.meche.engineering.cmu.edu/) working with [Dr. Sarah Bergbreiter](https://www.meche.engineering.cmu.edu/directory/bios/bergbreiter-sarah.html). I completed my undergraduate in mechanical engineering at the [University of Virginia](https://engineering.virginia.edu/department/mechanical-and-aerospace-engineering) and worked with [Dr. Hilary Bart-Smith](https://engineering.virginia.edu/faculty/hilary-bart-smith).
 
-I'm interested in how bio-inspired design and sensing can help robots better perceive and interact with fluid environments, and how novel morphologies can reduce computational burden to enable faster, more adaptive behaviors. My research is supported by the [NSF Graduate Research Fellowship](https://www.nsfgrfp.org/).
+I'm interested in how bio-inspired design and sensing can help robots better perceive and interact with fluid environments, and how novel morphologies can reduce computational burden to enable faster, more adaptive behaviors. My research is supported by the [NSF Graduate Research Fellowship](https://www.nsf.gov/funding/initiatives/grfp/about).
 
 In my free time, I do a lot of hiking and camping in the [Blue Ridge Mountains](https://www.nps.gov/blri/learn/nature/mountains.htm). I also like going bouldering, playing and [watching](https://en.wikipedia.org/wiki/Liverpool_F.C.) soccer, and improving my cooking skills.
 
