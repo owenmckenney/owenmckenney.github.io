@@ -11,7 +11,7 @@ profile:
   more_info:
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+social: true # includes social icons next to the name
 
 announcements:
   enabled: true # includes a list of news items
@@ -36,7 +36,8 @@ latest_posts:
 
 Hey there! I'm a Ph.D. student in the Mechanical Engineering Department at [Carnegie Mellon University](https://www.meche.engineering.cmu.edu/) working with [Dr. Sarah Bergbreiter](https://www.meche.engineering.cmu.edu/directory/bios/bergbreiter-sarah.html). I completed my undergraduate in mechanical engineering at the [University of Virginia](https://engineering.virginia.edu/department/mechanical-and-aerospace-engineering) and worked with [Dr. Hilary Bart-Smith](https://engineering.virginia.edu/faculty/hilary-bart-smith).
 
-I'm interested in how bio-inspired design and sensing can help robots better perceive and interact with fluid environments, and how novel morphologies can reduce computational burden to enable faster, more adaptive behaviors. My research is supported by the [NSF Graduate Research Fellowship](https://www.nsf.gov/funding/initiatives/grfp/about).
+My current research focuses on developing mechanoreceptors that enable robots to better perceive and adapt to dynamic fluid environments. I'm also interested in how novel robot and sensor morphologies can reduce computational burden and enable faster decision-making. My research is supported by the [NSF Graduate Research Fellowship](https://www.nsf.gov/funding/initiatives/grfp/about).
+
 
 In my free time, I do a lot of hiking and camping in the [Blue Ridge Mountains](https://www.nps.gov/blri/learn/nature/mountains.htm). I also like going bouldering, playing and [watching](https://en.wikipedia.org/wiki/Liverpool_F.C.) soccer, and improving my cooking skills.
 

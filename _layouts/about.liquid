@@ -2,15 +2,22 @@
 layout: default
 ---
 <div class="post">
-  <header class="post-header pb-3">
-    <h1 class="post-title">
-      {% if site.title == 'blank' %}
-        {{ site.first_name }} {{ site.middle_name }}
-        {{ site.last_name }}
-      {% else %}
-        {{ site.title }}
+  <header class="post-header pb-1">
+    <div class="d-flex flex-wrap justify-content-between align-items-center">
+      <h1 class="post-title">
+        {% if site.title == 'blank' %}
+          {{ site.first_name }} {{ site.middle_name }}
+          {{ site.last_name }}
+        {% else %}
+          {{ site.title }}
+        {% endif %}
+      </h1>
+      {% if page.social %}
+        <div class="social">
+          <div class="contact-icons">{% social_links %}</div>
+        </div>
       {% endif %}
-    </h1>
+    </div>
     <p class="desc">{{ page.subtitle }}</p>
   </header>
 
@@ -38,7 +45,7 @@ layout: default
       </div>
     {% endif %}
 
-    <div class="clearfix">{{ content }}</div>
+    <div class="clearfix" style="margin-bottom: 1.25rem">{{ content }}</div>
 
     <!-- Papers I like -->
     {% if site.enable_some_papers and page.some_papers_i_like_right_now %}
@@ -80,14 +87,6 @@ layout: default
         <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
       </h2>
       {% include selected_papers.liquid %}
-    {% endif %}
-
-    <!-- Social -->
-    {% if page.social %}
-      <div class="social">
-        <div class="contact-icons">{% social_links %}</div>
-
-      </div>
     {% endif %}
 
     {% if site.newsletter and site.newsletter.enabled and site.footer_fixed %}
